@@ -22,9 +22,13 @@ logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
 
+<img width="1112" height="627" alt="2" src="https://github.com/user-attachments/assets/2ece657d-4783-486c-aa4e-a807b1d0ea81" />
+
+
 # **Test Bench Program**
 
 
+<img width="1107" height="627" alt="2 1" src="https://github.com/user-attachments/assets/680ba24f-2b2c-400f-ad89-19dc8590866c" />
 
 
  
@@ -79,6 +83,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 Output
 # OUTPUT
 
+<img width="1105" height="490" alt="2 2" src="https://github.com/user-attachments/assets/c073a711-d74d-402f-8493-99dbbc230204" />
 
  
 # Viva-Voce Questions
